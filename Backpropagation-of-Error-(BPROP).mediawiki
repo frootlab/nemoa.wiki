@@ -1,0 +1,12 @@
+= Backpropagation of Error (BPROP) =
+
+== Description ==
+
+== Implementation ==
+
+== See also ==
+
+== External Links ==
+[http://en.wikipedia.org/wiki/Backpropagation wikipedia]
+
+== References ==
